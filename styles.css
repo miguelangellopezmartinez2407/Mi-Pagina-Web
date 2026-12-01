@@ -1,0 +1,264 @@
+:root{--tec:#1B396A;--tec2:#234b86;--light:#f4f4f4;--text:#555}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{margin:0;background:#fff;color:#666;font-family:Roboto,"Open Sans",Arial,sans-serif;overflow-x:hidden}
+a{text-decoration:none}
+
+/* ========================= GOB.MX ========================= */
+#barraGobmx{height:70px;background:#611232;display:flex;align-items:center;padding:0 max(20px,calc((100% - 1020px)/2));position:sticky;top:0;width:100%;z-index:1200;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+#barraGobmx .gob-logo{height:42px;display:block}
+#barraGobmx .gob-tools{margin-left:auto;display:flex;align-items:center;gap:28px;color:#fff;font-size:14px}
+#barraGobmx .gob-tools span{cursor:default}
+#barraGobmx .search-gob{font-size:21px;line-height:1}
+
+/* ========================= CABECERA ========================= */
+.contenedorGobierno{background:#fff;position:relative}
+.container-cabecera{max-width:1900px;margin:auto;min-height:102px;padding:10px 34px 9px;position:relative}
+.cabecera-marcas{display:flex;align-items:center;gap:28px;height:82px}
+.cabecera-marcas .educacion{width:250px;height:auto}
+.cabecera-marcas .tecnm{width:170px;height:88px;object-fit:contain}
+.contenedorAccesibilidad{position:absolute;right:34px;top:28px}
+.idiomas{display:flex;align-items:center;justify-content:flex-end;gap:8px;white-space:nowrap}
+.idiomas .util-icon{width:38px;height:38px;object-fit:contain;transition:transform .18s ease,filter .18s ease}
+.idiomas a:hover .util-icon{transform:translateY(-3px);filter:brightness(1.06)}
+.idiomas .acc-icon{width:31px;height:31px;object-fit:contain;margin-left:3px}
+.access-btn{border:0;background:transparent;color:var(--tec);font-weight:700;font-size:18px;cursor:pointer;padding:3px 5px}
+.access-btn:hover{background:#eef2f7;border-radius:4px}
+
+/* ========================= MENÚS ========================= */
+#main_navbar2,#main_navbar{width:100%;position:relative;z-index:1100}
+#main_navbar2{background:#fff;border-bottom:1px solid #ddd;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+#main_navbar{background:var(--tec);box-shadow:0 2px 5px rgba(0,0,0,.15)}
+#main_navbar2.menu-fixed{position:fixed;top:70px;left:0}
+#main_navbar.menu-fixed{position:fixed;top:110px;left:0}
+.nav-shell{width:100%;max-width:1900px;margin:auto;display:flex;align-items:center;min-height:40px}
+.search-box{width:155px;height:32px;margin:4px 8px 4px 12px;display:flex}
+.search-box input{width:100%;height:32px;border:1px solid #cfcfcf;padding:4px 9px;font-size:14px;outline:none}
+.search-box input:focus{border-color:var(--tec)}
+.nav-main-list{margin-left:auto;margin-right:10px;display:flex;align-items:stretch;list-style:none;padding:0;margin-top:0;margin-bottom:0;gap:2px}
+.nav-main-list>li{position:relative}
+.nav-main-list>li>a{display:flex;align-items:center;min-height:40px;padding:8px 12px;color:#111;font-size:17px;font-weight:400;line-height:1.2;white-space:nowrap}
+.nav-main-list>li>a:hover,.nav-main-list>li.open>a{background:#f3f3f3;color:#111}
+.nav-main-list .dropdown-menu{display:none;position:absolute;right:0;top:100%;min-width:210px;padding:5px 0;margin:0;background:#fff;border:0;border-radius:0;box-shadow:0 5px 12px rgba(0,0,0,.18);z-index:3000}
+.nav-main-list li.open>.dropdown-menu{display:block}
+.nav-main-list .dropdown-menu a{display:block;padding:9px 15px;color:#333;font-size:14px}
+.nav-main-list .dropdown-menu a:hover{background:#f1f1f1;color:var(--tec)}
+
+.blue-shell{min-height:40px;display:flex;align-items:center;max-width:1900px;margin:auto}
+.blue-home{width:54px;min-height:40px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;border-right:1px solid rgba(255,255,255,.12)}
+.blue-home:hover{background:#244a80;color:#fff}
+.blue-list{display:flex;align-items:stretch;list-style:none;padding:0;margin:0 auto;gap:0}
+.blue-list>li{position:relative}
+.blue-list>li>a{display:flex;align-items:center;min-height:40px;color:#fff;font-size:16px;font-weight:600;line-height:1.2;padding:8px 14px;white-space:nowrap}
+.blue-list>li>a:hover,.blue-list>li.open>a{background:#244a80;color:#fff}
+.blue-list .dropdown-menu{display:none;position:absolute;left:0;top:100%;min-width:225px;padding:5px 0;margin:0;background:var(--tec);border:0;border-radius:0;box-shadow:0 6px 12px rgba(0,0,0,.25);z-index:3000}
+.blue-list li.open>.dropdown-menu{display:block}
+.blue-list .dropdown-menu a{display:block;color:#fff!important;padding:9px 14px;font-size:13px;font-weight:500}
+.blue-list .dropdown-menu a:hover{background:#254c85}
+.chev{font-size:10px;margin-left:5px;opacity:.9}
+
+/* ========================= SLIDER ========================= */
+.principal{width:100%;margin:0;position:relative;background:#fff;overflow:hidden}
+.hero-track{display:flex;width:1000%;transform:translateX(0);transition:transform .7s ease-in-out}
+.hero-slide{width:10%;flex:0 0 10%;position:relative}
+.hero-slide img{display:block;width:100%;height:auto;max-height:570px;object-fit:cover}
+.hero-dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:7px;z-index:4}
+.hero-dot{width:11px;height:11px;border-radius:50%;border:0;background:rgba(255,255,255,.6);padding:0;box-shadow:0 0 2px #333;cursor:pointer}
+.hero-dot.active{background:#fff}
+
+/* ========================= CONTENIDO ========================= */
+.page-section{background:#f4f4f4}
+.section-inner{max-width:1200px;margin:0 auto;padding:0 20px}
+.section-title{font-size:2.1rem;font-weight:400;text-align:center;color:#555;margin:0;padding:22px 0 14px}
+
+/* Noticias */
+.news-wrap{position:relative;overflow:hidden;padding:0 34px 18px}
+.news-track{display:flex;transition:transform .55s ease}
+.news-card{flex:0 0 25%;padding:8px 9px;text-align:center}
+.news-card img{display:block;width:100%;height:150px;object-fit:cover;margin:0 auto 8px}
+.news-card h6{height:47px;overflow:hidden;font-size:14px;line-height:1.25;color:#555;margin:0;padding:5px 2px}
+.news-card a{font-size:13px;color:#2e5c8d}
+.carousel-arrow{position:absolute;top:78px;width:32px;height:52px;border:0;background:transparent;color:#1B396A;font-size:40px;line-height:40px;z-index:5;cursor:pointer}
+.carousel-arrow:hover{transform:scale(1.1)}
+.carousel-arrow.prev{left:0}.carousel-arrow.next{right:0}
+
+/* Síguenos */
+.social-area{display:flex;justify-content:center;gap:22px;padding:20px 0 25px;flex-wrap:wrap;background:#f4f4f4}
+.social-card{width:350px;height:525px;background:transparent;border:0;overflow:hidden;position:relative}
+.social-content{padding:16px;color:#777;font-size:14px}
+.social-placeholder{height:440px;background:linear-gradient(#fafafa,#efefef);display:flex;align-items:center;justify-content:center;text-align:center;color:#888;padding:25px}
+.social-placeholder strong{display:block;color:#1B396A;font-size:21px;margin-bottom:10px}
+.social-frame{display:block;width:350px;height:525px;border:0;background:#f4f4f4}
+
+/* Anexos */
+.section-light{background:#f4f4f4}
+.carousel-row{position:relative;display:flex;align-items:center;gap:8px;padding:0 12px}
+.carousel-arrow{width:42px;height:52px;border:none;background:transparent;color:#6e6e6e;font-size:56px;line-height:1;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
+.annex-section{padding:10px 0 18px}
+.annex-row{max-width:1180px;margin:0 auto}
+.annex-viewport{overflow:hidden;flex:1}
+.annex-track{display:flex;gap:0;transition:transform .45s ease}
+.annex-track>div{flex:0 0 calc(100% / 4);padding:0 8px;box-sizing:border-box}
+.annex-track img{display:block;width:100%;height:170px;object-fit:contain;background:transparent;border:0}
+.annex-arrow.prev{margin-right:4px}.annex-arrow.next{margin-left:4px}
+
+/* OCC / empleo */
+.employment{width:100%;background:#fff;padding:18px 20px;display:flex;align-items:center;justify-content:center;gap:24px;border-top:1px solid #e5e5e5;border-bottom:1px solid #e5e5e5}
+.employment p{margin:0;font-size:22px;color:#333;font-weight:600}
+.employment button{border:1px solid #083cae;background:#083cae;color:#fff;border-radius:4px;padding:10px 22px;font-size:15px;cursor:pointer}
+.employment button:hover{filter:brightness(1.08)}
+
+/* Sitios */
+.interest{background:#f4f4f4;padding:0 20px 25px}
+.interest-grid{max-width:1120px;margin:auto;display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap}
+.interest-grid a{width:196px;height:125px;display:flex;align-items:center;justify-content:center;background:#fff;transition:transform .2s ease}
+.interest-grid a:hover{transform:translateY(-4px)}
+.interest-grid img{max-width:100%;max-height:100%;object-fit:contain}
+
+/* Footer */
+.site-footer{background:#1B396A;color:#fff;padding:34px 20px 12px}
+.footer-grid{max-width:1300px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1.95fr;gap:30px;align-items:start}
+.site-footer h4{font-size:18px;font-weight:500;margin:0 0 12px;padding:0;color:#fff}
+.site-footer p,.site-footer a{color:#fff;font-size:14px;line-height:1.6}
+.footer-links a{display:block;margin-bottom:4px}
+.map-box{height:450px;border:1px solid rgba(255,255,255,.45);position:relative;overflow:hidden;background:#dfe8ef}
+.map-box iframe{display:block;width:100%;height:100%;border:0}
+.footer-bottom{max-width:1180px;margin:22px auto 0;border-top:1px solid rgba(255,255,255,.28);padding-top:12px;text-align:center;font-size:12px}
+
+/* Pie oficial Gobierno de México */
+.gob-footer{background:#611232;color:#fff;padding:28px 20px 34px}
+.gob-footer-inner{max-width:1020px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:34px;align-items:start}
+.gob-footer-logo{width:180px;height:auto;margin-top:6px}
+.gob-footer h5{font-size:18px;font-weight:600;margin:0 0 16px;color:#fff}
+.gob-footer p,.gob-footer a{color:#fff;font-size:14px;line-height:1.65}
+.gob-footer a{text-decoration:underline}
+.gob-footer ul{list-style:none;padding:0;margin:0}
+.gob-footer li{margin-bottom:4px}
+.gob-social{display:flex;gap:17px;margin:0 0 22px}
+.gob-social a{text-decoration:none;font-size:23px;font-weight:700}
+.gob-help{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700}
+.gob-help strong{font-size:28px;line-height:1}
+
+/* Página Nuestra Historia */
+.history-header{max-width:1180px;margin:auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff}
+.history-brand{display:flex;align-items:center;gap:22px}
+.history-brand img:first-child{width:220px;height:auto}
+.history-brand img:last-child{width:145px;height:75px;object-fit:contain}
+.history-back{background:var(--tec);color:#fff!important;padding:10px 16px;font-size:14px;font-weight:700}
+.history-back:hover{background:var(--tec2);text-decoration:none}
+.history-hero{background:var(--tec);color:#fff;min-height:300px;padding:52px max(24px,calc((100% - 1050px)/2));display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:58px}
+.history-hero h1{font-size:clamp(2.4rem,5vw,4.4rem);font-weight:400;margin:8px 0 18px}
+.history-hero p{font-size:18px;line-height:1.65;max-width:650px;margin:0}
+.history-hero .history-kicker{text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700;color:#b9d0ed}
+.history-hero img{width:100%;max-width:330px;justify-self:end;background:#fff;padding:16px;object-fit:contain}
+.history-intro{max-width:850px;margin:auto;padding:52px 20px 28px;text-align:center}
+.history-intro h2{color:var(--tec);font-size:2rem;font-weight:400;margin:0 0 14px}
+.history-intro p{font-size:17px;line-height:1.7;margin:0;color:#666}
+.timeline{max-width:900px;margin:0 auto;padding:22px 20px 70px;position:relative}
+.timeline:before{content:"";position:absolute;left:114px;top:25px;bottom:70px;width:3px;background:#d4dfed}
+.timeline-item{display:grid;grid-template-columns:150px 1fr;gap:34px;position:relative;margin:0 0 28px}
+.timeline-year{color:var(--tec);font-size:24px;font-weight:700;text-align:right;padding-top:4px}
+.timeline-content{background:#fff;border-left:5px solid var(--tec);box-shadow:0 2px 10px rgba(0,0,0,.08);padding:20px 24px}
+.timeline-content h2{font-size:20px;color:var(--tec);margin:0 0 8px}
+.timeline-content p{font-size:15px;line-height:1.65;color:#666;margin:0}
+.history-footer{background:#611232;color:#fff;text-align:center;padding:24px 20px}
+.history-footer p{margin:0 0 8px;font-size:14px}.history-footer a{color:#fff;text-decoration:underline;font-size:14px}
+.history-main{background:#f4f4f4;padding-bottom:44px}
+.history-title-band{max-width:1180px;margin:auto;padding:34px 20px 18px;text-align:center}
+.history-title-band h1{font-size:2.8rem;font-weight:400;color:#555;margin:0}
+.history-cover{display:block;width:min(710px,100%);height:auto;margin:28px auto 0}
+.history-white-nav{height:42px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;color:#333;font-size:14px;background:#fff;position:sticky;top:70px;z-index:1100}
+.history-white-nav span{border:1px solid #ddd;padding:4px 10px;color:#777}
+.history-white-nav div{font-weight:600}
+.history-blue-nav{min-height:36px;display:flex;align-items:center;justify-content:center;gap:18px;padding:0 10px;background:var(--tec);color:#fff;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;position:sticky;top:112px;z-index:1099}
+.history-blue-nav a,.history-blue-nav span{color:#fff}
+.history-tools{color:var(--tec);font-size:17px;font-weight:700;white-space:nowrap}
+.history-table-wrap{width:100%;margin:auto;overflow-x:auto;padding:0}
+.history-table{width:100%;min-width:850px;border-collapse:collapse;background:#fff;color:#555}
+.history-table th{background:var(--tec);color:#fff;font-size:14px;font-weight:700;padding:14px 16px;text-align:center}
+.history-table td{border:1px solid #d8d8d8;padding:18px 16px;vertical-align:top;line-height:1.6}
+.history-table td:first-child{width:48px;text-align:center;vertical-align:middle;color:#666;font-size:16px;font-weight:400}
+.history-table td:nth-child(2){width:380px;text-align:center}
+.history-table td:nth-child(2) img{display:block;width:100%;max-width:360px;height:auto;margin:0 auto}
+.history-table td p{margin:0;white-space:pre-line;font-size:15px}
+
+/* Botón de accesibilidad, como en el sitio */
+.access-float{position:fixed;right:18px;bottom:20px;width:48px;height:48px;border-radius:50%;background:#1B396A;color:#fff;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:2000;font-size:23px;cursor:pointer}
+.access-panel{position:fixed;right:18px;bottom:78px;width:285px;background:#fff;border:1px solid #ddd;box-shadow:0 5px 20px rgba(0,0,0,.22);z-index:1999;display:none}
+.access-panel.open{display:block}
+.access-panel h5{margin:0;padding:12px 15px;background:var(--tec);color:#fff}
+.access-panel button{width:100%;text-align:left;border:0;border-bottom:1px solid #eee;background:#fff;padding:10px 14px;color:#444;cursor:pointer}
+.access-panel button:hover{background:#f2f5f8}
+body.high-contrast{background:#000;color:#fff;filter:grayscale(1) contrast(1.15)}
+body.high-contrast .site-footer,body.high-contrast #main_navbar,body.high-contrast #main_navbar2{background:#000!important}
+
+/* ========================= RESPONSIVE ========================= */
+@media (max-width:1200px){
+  .nav-main-list>li>a{padding-left:8px;padding-right:8px;font-size:12px}
+  .blue-list>li>a{padding-left:7px;padding-right:7px;font-size:12px}
+  .news-card{flex-basis:33.3333%}
+  .annex-item{flex-basis:20%}
+}
+@media (max-width:900px){
+  .container-cabecera{padding:8px 16px;min-height:82px}.cabecera-marcas{height:66px;gap:14px}.cabecera-marcas .educacion{width:190px}.cabecera-marcas .tecnm{width:120px;height:65px}.contenedorAccesibilidad{right:15px;top:16px}.idiomas{gap:4px}.idiomas .util-icon{width:30px;height:30px}.idiomas .acc-icon{width:25px;height:25px}.access-btn{font-size:15px}
+  .search-box{display:none}.nav-main-list{margin-left:auto}.nav-main-list>li>a{font-size:11px;padding:7px 6px}
+  .blue-list{overflow-x:auto;width:100%;justify-content:flex-start}.blue-home{flex:0 0 45px}.blue-list>li>a{font-size:11px}
+  .news-card{flex-basis:50%}.annex-item{flex-basis:25%}.footer-grid{grid-template-columns:1fr 1fr}
+  .history-hero{grid-template-columns:1fr;padding:42px 28px;gap:28px}.history-hero img{justify-self:start;width:260px}.timeline:before{left:83px}.timeline-item{grid-template-columns:110px 1fr;gap:25px}
+}
+@media (max-width:700px){
+  #barraGobmx{height:57px;padding:0 12px}#barraGobmx .gob-logo{height:34px}.gob-tools{display:none!important}.container-cabecera{min-height:78px;padding:6px 10px}.cabecera-marcas{height:64px}.cabecera-marcas .educacion{width:145px}.cabecera-marcas .tecnm{width:90px;height:56px}.contenedorAccesibilidad{position:static;margin-top:-5px}.idiomas{justify-content:flex-start;gap:4px;overflow-x:auto}.idiomas .util-icon{width:28px;height:28px}.idiomas .acc-icon{width:25px;height:25px}.access-btn{font-size:14px}.nav-shell,.blue-shell{overflow-x:auto}.nav-main-list{margin-left:0;min-width:max-content}.nav-main-list>li>a{font-size:11px}.blue-list{min-width:max-content}.blue-list>li>a{font-size:11px;padding:6px 8px}.principal{margin-top:0}.hero-slide img{min-height:180px;object-fit:cover}.section-inner{padding:0 10px}.section-title{font-size:1.8rem}.news-wrap{padding-left:24px;padding-right:24px}.news-card{flex-basis:100%}.annex-wrap{padding-left:30px;padding-right:30px}.annex-item{flex-basis:50%}.employment{flex-direction:column;text-align:center;gap:10px}.footer-grid{grid-template-columns:1fr}.map-box{height:300px}.gob-footer-inner{grid-template-columns:1fr 1fr;gap:24px}.site-footer{padding-left:14px;padding-right:14px}.access-float{right:10px;bottom:10px}#main_navbar2.menu-fixed{top:57px}#main_navbar.menu-fixed{top:97px}
+  .history-header{padding:14px 12px;align-items:flex-start;flex-direction:column}.history-brand{gap:12px}.history-brand img:first-child{width:145px}.history-brand img:last-child{width:90px;height:52px}.history-back{align-self:stretch;text-align:center}.history-hero{padding:34px 18px}.history-hero h1{font-size:2.7rem}.history-hero p{font-size:16px}.history-hero img{width:210px}.history-intro{padding:36px 18px 20px}.timeline{padding:15px 14px 50px}.timeline:before{display:none}.timeline-item{display:block;margin-bottom:18px}.timeline-year{text-align:left;padding:0 0 7px 5px;font-size:22px}.timeline-content{padding:17px 18px}.gob-footer-inner{grid-template-columns:1fr}
+  .history-title-band{padding:26px 14px 14px}.history-title-band h1{font-size:2.15rem}.history-cover{margin-top:20px}.history-white-nav{display:none}.history-blue-nav{justify-content:flex-start;overflow-x:auto;gap:14px;font-size:12px;top:57px}.history-table td{padding:13px 12px}.history-table td:nth-child(2){width:320px}.history-table td:nth-child(2) img{max-width:300px}
+}
+
+/* Página independiente Misión y Visión — misma identidad que Historia */
+.mission-main{background:#f4f4f4;padding-bottom:36px}
+.mission-title-band{max-width:1180px;margin:auto;text-align:center;padding:22px 18px 18px}
+.mission-title-band h1{font-size:clamp(24px,2vw,32px);color:#18396a;font-weight:600;margin:0 0 22px}
+.mission-cover{display:block;width:min(475px,100%);height:auto;aspect-ratio:544/312;object-fit:cover;margin:0 auto 20px}
+.mission-table-wrap{width:100%;overflow-x:auto;padding:0 12px 16px}
+.mission-table{width:100%;border-collapse:collapse;background:white;table-layout:fixed;font-size:16px;line-height:1.5;color:#666}
+.mission-table th,.mission-table td{border:1px solid #e0e4e8;padding:12px 15px;text-align:center;vertical-align:middle}
+.mission-table th{font-weight:700;color:#4a5261;font-size:15px;background:#f9fafb}
+.mission-nav-drop{position:relative;display:flex;align-items:center;height:100%;font-size:inherit}
+.mission-nav-drop>button{border:0;background:none;color:#fff;font-size:inherit;font-weight:inherit;padding:10px 3px;cursor:pointer}
+.mission-nav-links{display:none;position:absolute;left:0;top:100%;background:#1d3b6c;min-width:205px;z-index:2000;box-shadow:0 4px 12px #0003}
+.mission-nav-links a{display:block;color:white;padding:12px 14px;text-decoration:none}
+.mission-nav-links a:hover,.mission-nav-links a[aria-current="page"]{background:#2f548a;color:#fff}
+.mission-nav-drop:hover .mission-nav-links,.mission-nav-drop:focus-within .mission-nav-links{display:block}
+.history-blue-nav:has(.mission-nav-drop){overflow:visible}
+@media(max-width:768px){.mission-table th,.mission-table td{padding:10px 9px;font-size:13px}.mission-cover{width:min(440px,100%)}.mission-nav-links{position:fixed;top:auto;left:60px}}
+
+/* Diez banners locales, todos a la misma altura para evitar saltos al cambiar. */
+.hero-slide img{width:100%;height:clamp(220px,24vw,420px);max-height:none;object-fit:cover;object-position:center center}
+
+/* Actualización de Comunicación y Síguenos — diciembre 2026 */
+.news-card img{height:145px;object-fit:cover;border-radius:2px}
+.news-card h6{min-height:52px;height:auto;max-height:68px;font-weight:700}
+.news-card a{text-decoration:none}
+.news-card a:hover{text-decoration:underline}
+.social-card{height:auto;min-height:525px;display:flex;flex-direction:column;align-items:stretch}
+.social-frame{height:500px;max-width:100%}
+.social-fallback-link{display:block;text-align:center;font-size:13px;padding:6px 8px;color:#244a77;background:#f7f7f7;text-decoration:none}
+.social-fallback-link:hover{text-decoration:underline}
+@media(max-width:760px){.social-card{width:min(350px,96vw)}.social-frame{width:100%}}
+
+/* Corrección final de visibilidad (imágenes nítidas y sin velo) */
+.principal .hero-track,.principal .hero-slide,.principal .hero-slide img,
+.news-track,.news-card,.news-card img{opacity:1!important;mix-blend-mode:normal!important}
+.principal .hero-slide:before,.principal .hero-slide:after{display:none!important}
+.principal .hero-slide img{filter:contrast(1.16) saturate(1.17) brightness(.98)!important}
+.news-card img{filter:contrast(1.12) saturate(1.13)!important;border-radius:3px}
+.news-wrap{overflow:hidden}
+.news-card{box-sizing:border-box}
+.youtube-preview{position:relative;display:block;width:100%;height:480px;background:#050505;overflow:hidden;text-decoration:none}
+.youtube-preview img{width:100%;height:100%;display:block;object-fit:cover;filter:contrast(1.08) saturate(1.06)}
+.youtube-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;background:#e62117;color:white;width:72px;height:51px;border-radius:14px;font-size:30px;box-shadow:0 4px 14px #0007;pointer-events:none}
+.youtube-preview:hover .youtube-play{background:#c91812;transform:translate(-50%,-50%) scale(1.07)}
+.social-youtube{background:#050505}
+.social-youtube .social-fallback-link{background:#fff;color:#214573}
+@media (max-width:700px){.news-card{flex:0 0 100%}.youtube-preview{height:440px}}
+
+/* Portada YouTube: imagen ya incluye icono rojo. No sobreponer otro. */
+.youtube-play{display:none!important}
